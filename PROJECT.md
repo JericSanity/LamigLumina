@@ -1,6 +1,6 @@
 # LamigLumina: Aircon Service Booking
 
-**Developer:** Lord Jeric Bernales (BSIT-3A) · **Users:** Dispatcher, Technician, Customer
+**Developer:** Lord Jeric Bernales (BSIT-3A) · **Users:** Dispatcher, Technician, Customer  
 **Final pull request deadline:** Friday, December 4
 
 ---
@@ -23,7 +23,7 @@ To develop a booking system that schedules technicians and reminds customers of 
 - Key feature: a technician cannot be booked for overlapping jobs, and each unit's next cleaning date is computed six months after its last service
 - Search or filter on the main list, with pagination once records pass 20
 
-**Main CRUD resources (minimum):** Aircon units, Bookings, Technicians
+**Main CRUD resources (minimum):** Aircon units, Bookings, Technicians  
 **Key feature beyond CRUD:** A technician cannot be booked for overlapping jobs, and each unit's next cleaning date is computed six months after its last service
 
 ## Who can do what
