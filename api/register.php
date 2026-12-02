@@ -4,7 +4,7 @@
 require_once __DIR__ . "/../config/database.php";
 require_once __DIR__ . "/_auth.php";
 
-if ($_SERVER["REQUEST_METHOD"] !== "GET") {
+if ($_SERVER["REQUEST_METHOD"] !== "POST") {
     respond(405, ["success" => false, "message" => "Method not allowed."]);
 }
 
