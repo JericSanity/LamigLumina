@@ -1,7 +1,8 @@
 
 <?php
 
-require_once __DIR__ . "/../config/database.php";
+require_once __DIR__ . '/db.php';
+$pdo = db();
 require_once __DIR__ . "/_auth.php";
 
 if ($_SERVER["REQUEST_METHOD"] !== "POST") {

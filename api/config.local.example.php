@@ -1,13 +1,9 @@
 <?php
-// LOCAL ONLY. Copy this file to config.local.php (same folder) and edit it.
-// config.local.php is ignored by git, so your local password never reaches GitHub.
-// On the server, a different config is provided automatically.
+// Local development only. DeployHost supplies its own ../../config.php.
+// Keep the same flat keys expected by api/db.php.
 return [
-    "db" => [
-        "host" => "127.0.0.1",
-        "user" => "root",
-        "pass" => "",
-        "name" => "lamiglumina_db",
-        "port" => 3306,
-    ]
+    'db_host' => '127.0.0.1',
+    'db_name' => 'lamiglumina_db',
+    'db_user' => 'root',
+    'db_pass' => '',
 ];
