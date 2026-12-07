@@ -157,7 +157,7 @@ function AuthScreen({mode,setMode,onSubmit,busy,error,notice}) {
 }
 
 function Field({label,name,type="text",value,onChange,placeholder,required=true,children}) {
-  return <label className="field"><span>{label}</span>{children || <input name={name} type={type} value={value ?? ""} onChange={onChange ? e => onChange(e.target.value) : undefined} defaultValue={onChange ? undefined : value ?? ""} placeholder={placeholder} required={required}/>}</label>;
+  return <label className="field"><span>{label}</span>{children || <input name={name} type={type} {...(onChange ? {value:value ?? "",onChange:e=>onChange(e.target.value)} : {defaultValue:value ?? ""})} placeholder={placeholder} required={required}/>}</label>;
 }
 function Stat({label,value,icon:Icon,tone,sub}) {
   return <div className="stat-card"><div className={`stat-icon ${tone}`}><Icon size={20}/></div><div><span>{label}</span><strong>{value}</strong><small>{sub}</small></div></div>;
