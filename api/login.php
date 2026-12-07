@@ -20,6 +20,7 @@ $stmt = $pdo->prepare("
     WHERE email = ?
 ");
 
+
 $stmt->execute([$email]);
 $user = $stmt->fetch();
 
