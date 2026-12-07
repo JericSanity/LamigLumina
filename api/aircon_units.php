@@ -4,7 +4,6 @@
 require_once __DIR__ . '/db.php';
 $pdo = db();
 require_once __DIR__ . "/_auth.php";
-
 $user = requireLogin();
 $method = $_SERVER["REQUEST_METHOD"];
 
