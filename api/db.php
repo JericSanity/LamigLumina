@@ -15,6 +15,7 @@ function load_config(): array {
     $local = __DIR__ . '/config.local.php';
     if (is_file($local)) return require $local;
     json_out(['error' => 'No database config. Copy api/config.local.example.php to api/config.local.php'], 500);
+    exit;
 }
 
 function db(): PDO {
@@ -29,7 +30,7 @@ function db(): PDO {
     return $pdo;
 }
 
-function json_out($data, int $status = 200): void {
+function json_out(array $data, int $status = 200): void {
     http_response_code($status);
     header('Content-Type: application/json; charset=utf-8');
     echo json_encode($data);

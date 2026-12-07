@@ -7,7 +7,7 @@ if (session_status() === PHP_SESSION_NONE) {
 
 header("Content-Type: application/json");
 
-function respond($status, $data) {
+function respond(int $status, array $data): void {
     http_response_code($status);
     echo json_encode($data);
     exit;
@@ -24,7 +24,7 @@ function requireLogin() {
     return $_SESSION["user"];
 }
 
-function requireRole($roles) {
+function requireRole(array $roles){
     $user = requireLogin();
 
     if (!in_array($user["role"], $roles, true)) {
