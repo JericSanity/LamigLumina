@@ -9,6 +9,7 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
     respond(405, ["success" => false, "message" => "Method not allowed."]);
 }
 
+
 $data = getRequestData();
 
 $email = trim($data["email"] ?? "");
